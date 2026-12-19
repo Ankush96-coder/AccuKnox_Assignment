@@ -1,0 +1,8 @@
+Project I am proud of: Sylmet - Personal AI Agent
+
+Link: https://github.com/Ankush96-coder/sylmet-ai-agent
+
+Why it is hard:
+1. It is an AI agent, not a normal chatbot. The LLM has to choose the right tool from 28 tools (tasks, reminders, calendar, expenses, web search etc.) and finish the job step by step.
+2. It runs on web (React) and mobile (React Native), and routines like "brief me every morning at 7" must run on the server even when the phone is off.
+3. It is a full product, not just a demo: login with roles, Free and Pro plans with Razorpay payments, and deployment with Docker, Jenkins and AWS EC2.

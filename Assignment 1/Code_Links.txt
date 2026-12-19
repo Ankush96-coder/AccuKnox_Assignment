@@ -1,0 +1,15 @@
+Most complex Python code I have written:
+https://github.com/Ankush96-coder/rag-docmind
+
+DocMind is a RAG chatbot that answers questions from your own documents.
+I wrote my own BM25 search, mixed it with vector search, and the answers
+show the file and page they came from. It has a FastAPI backend and 135 tests.
+
+
+Most complex database code I have written:
+https://github.com/Ankush96-coder/sylmet-ai-agent/blob/main/backend/app/db.py
+
+This is the database code of my Sylmet AI agent, written in Python with SQLite.
+It has 22 tables like users, subscriptions, payments, conversations, messages,
+routines, tasks, reminders, notes, expenses and memories. It saves all the
+user data, chat history and routines of the agent.
