@@ -7,9 +7,10 @@ show the file and page they came from. It has a FastAPI backend and 135 tests.
 
 
 Most complex database code I have written:
-https://github.com/Ankush96-coder/sylmet-ai-agent/blob/main/backend/app/db.py
+https://github.com/Ankush96-coder/swaad-food-delivery/tree/main/app
 
-This is the database code of my Sylmet AI agent, written in Python with SQLite.
-It has 22 tables like users, subscriptions, payments, conversations, messages,
-routines, tasks, reminders, notes, expenses and memories. It saves all the
-user data, chat history and routines of the agent.
+This is my Swaad food delivery app, written in Python with FastAPI, SQLAlchemy and SQLite.
+- models/       : 6 tables - users, restaurants, menu_items, cart_items, orders, order_items
+- repositories/ : all database queries (search, filters, counts, revenue sum)
+- services/order_service.py : places the order and empties the cart in one transaction,
+                              with rollback if something fails

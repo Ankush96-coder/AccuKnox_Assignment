@@ -8,7 +8,7 @@
 | Data Processing and Visualization (scores, average, bar chart) | [task2_scores_api_chart.py](Assignment%201/task2_scores_api_chart.py) |
 | CSV Data Import to a Database | [task3_csv_to_sqlite.py](Assignment%201/task3_csv_to_sqlite.py) |
 | Most complex Python code | https://github.com/Ankush96-coder/rag-docmind |
-| Most complex database code | https://github.com/Ankush96-coder/sylmet-ai-agent/blob/main/backend/app/db.py |
+| Most complex database code | https://github.com/Ankush96-coder/swaad-food-delivery/tree/main/app |
 
 More details: [Code_Links.txt](Assignment%201/Code_Links.txt)
 
@@ -33,10 +33,10 @@ Self rating, LLM chatbot architecture and vector databases:
 
 ## Problem Statement 3
 
-Project I am proud of: **Sylmet - Personal AI Agent**
-https://github.com/Ankush96-coder/sylmet-ai-agent
+Project I am proud of: **Swaad - Food Delivery App** (Python, FastAPI, SQLite)
+https://github.com/Ankush96-coder/swaad-food-delivery
 
 Why it is hard:
-1. It is an AI agent, not a normal chatbot. The LLM has to choose the right tool from 28 tools and finish the job step by step.
-2. It runs on web (React) and mobile (React Native), and routines like "brief me every morning at 7" run on the server even when the phone is off.
-3. It is a full product, not just a demo: login with roles, Free and Pro plans with Razorpay payments, and deployment with Docker, Jenkins and AWS EC2.
+1. The order has a full life cycle (Placed -> Preparing -> Out for delivery -> Delivered / Cancelled), and the code allows only the correct next step, so a wrong status change is blocked.
+2. Placing an order must be safe: the order is created and the cart is emptied in one database transaction, and the name and price of each item are saved at order time so later menu changes do not change old orders.
+3. It has two roles with JWT login (customer and admin), a rule that one cart can have food from only one restaurant, and a professional layered structure (routers, services, repositories, models) tested with 15 API tests.
