@@ -1,2 +1,13 @@
-*.db
+# python
 __pycache__/
+*.pyc
+venv/
+.venv/
+
+# database files
+*.db
+
+# others
+.vscode/
+.idea/
+.env

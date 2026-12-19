@@ -1,42 +1,42 @@
-# AccuKnox Assignment - Ankush Babar
+# AccuKnox Assignment
 
-## Problem Statement 1
+Name: Ankush Babar
 
-| Task | Answer |
-|---|---|
-| API Data Retrieval and Storage (books API to SQLite) | [task1_books_api_to_sqlite.py](Assignment%201/task1_books_api_to_sqlite.py) |
-| Data Processing and Visualization (scores, average, bar chart) | [task2_scores_api_chart.py](Assignment%201/task2_scores_api_chart.py) |
-| CSV Data Import to a Database | [task3_csv_to_sqlite.py](Assignment%201/task3_csv_to_sqlite.py) |
-| Most complex Python code | https://github.com/Ankush96-coder/rag-docmind |
-| Most complex database code | https://github.com/Ankush96-coder/swaad-food-delivery/tree/main/app |
+This repo has my answers for all 3 problem statements.
 
-More details: [Code_Links.txt](Assignment%201/Code_Links.txt)
+## Assignment 1
 
-### How to run
-```bash
-cd "Assignment 1"
+Python tasks are in the `Assignment 1` folder.
+
+1. Books API to SQLite - `task1_books_api_to_sqlite.py`
+2. Student scores, average and bar chart - `task2_scores_api_chart.py`
+3. CSV file to SQLite - `task3_csv_to_sqlite.py`
+
+Most complex Python code: https://github.com/Ankush96-coder/rag-docmind
+
+Most complex database code: https://github.com/Ankush96-coder/swaad-food-delivery/tree/main/app
+
+To run:
+
+```
 pip install requests matplotlib
-
 python task1_books_api_to_sqlite.py
-
-# task 2: start the API first in another terminal
-python -m http.server 8000
-python task2_scores_api_chart.py
-
 python task3_csv_to_sqlite.py
 ```
 
-## Problem Statement 2
+For task 2, first start the API in another terminal with `python -m http.server 8000`, then run `python task2_scores_api_chart.py`.
 
-Self rating, LLM chatbot architecture and vector databases:
-[Interview_Answers.docx](Assignment%202/Interview_Answers.docx)
+## Assignment 2
 
-## Problem Statement 3
+My answers are in `Assignment 2/Interview_Answers.docx` (self rating, LLM chatbot architecture and vector databases).
 
-Project I am proud of: **Swaad - Food Delivery App** (Python, FastAPI, SQLite)
+## Assignment 3
+
+Project I am proud of: Swaad - Food Delivery App
+
 https://github.com/Ankush96-coder/swaad-food-delivery
 
 Why it is hard:
-1. The order has a full life cycle (Placed -> Preparing -> Out for delivery -> Delivered / Cancelled), and the code allows only the correct next step, so a wrong status change is blocked.
-2. Placing an order must be safe: the order is created and the cart is emptied in one database transaction, and the name and price of each item are saved at order time so later menu changes do not change old orders.
-3. It has two roles with JWT login (customer and admin), a rule that one cart can have food from only one restaurant, and a professional layered structure (routers, services, repositories, models) tested with 15 API tests.
+1. The order status can move only one step at a time (Placed, Preparing, Out for delivery, Delivered or Cancelled), so a wrong status change is blocked.
+2. When an order is placed, the order is saved and the cart is cleared in one database transaction, and item price is saved at order time so old orders do not change.
+3. It has JWT login with customer and admin roles, one cart can have food from only one restaurant, and I tested it with 15 API tests.
